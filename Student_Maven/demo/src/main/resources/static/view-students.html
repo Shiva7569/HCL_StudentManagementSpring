@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>View Students</h2>
+
+    <div class="sorting">
+        <button class="primary-btn" onclick="loadStudents()">View All</button>
+        <button class="primary-btn" onclick="loadSorted('by-id')">Sort By ID</button>
+        <button class="primary-btn" onclick="loadSorted('by-firstname')">Sort By First Name</button>
+        <button class="primary-btn" onclick="loadSorted('by-date')">Sort By Date</button>
+    </div>
+
+    <table id="studentTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>First</th>
+                <th>Last</th>
+                <th>Type</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <a href="dashboard.html"><button>Back</button></a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

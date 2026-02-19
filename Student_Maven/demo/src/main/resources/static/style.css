@@ -1,0 +1,78 @@
+/* DASHBOARD BACKGROUND */
+.dashboard-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+}
+
+/* Title */
+.dashboard-title {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+/* 2x2 GRID */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 280px);
+    gap: 40px;
+}
+
+/* CARD STYLE */
+.dashboard-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.4s ease;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.dashboard-card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.dashboard-card h2 {
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Hover Animation */
+.dashboard-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0,0,0,0.3);
+}
+
+/* Individual Card Colors */
+.add { border-top: 6px solid #1cc88a; }
+.view { border-top: 6px solid #4e73df; }
+.update { border-top: 6px solid #f6c23e; }
+.delete { border-top: 6px solid #e74a3b; }
+
+/* Logout Button */
+.logout-btn {
+    margin-top: 50px;
+    padding: 12px 30px;
+    border-radius: 10px;
+    border: none;
+    background: #e74a3b;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+}

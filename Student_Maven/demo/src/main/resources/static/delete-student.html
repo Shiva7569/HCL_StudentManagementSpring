@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card center">
+    <h2>Delete Student</h2>
+
+    <form onsubmit="deleteStudent(event)">
+        <input type="number" id="studentId" placeholder="Enter Student ID" required>
+        <button type="submit" class="danger-btn">Delete</button>
+    </form>
+
+    <br>
+
+    <!-- RESULT SECTION -->
+    <div id="result"></div>
+
+    <br>
+    <a href="dashboard.html">
+        <button class="secondary-btn">Back to Dashboard</button>
+    </a>
+</div>
+
+<script>
+function deleteStudent(event) {
+    event.preventDefault();
+
+    const id = document.getElementById("studentId").value;
+
+    fetch("/students/" + id, {
+        method: "DELETE"
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Student not found");
+        }
+        return response.json();
+    })
+    .then(data => {
+
+        document.getElementById("result").innerHTML = `
+            <div style="
+                margin-top:20px;
+                padding:20px;
+                border-radius:12px;
+                background:#f8d7da;
+                color:#721c24;
+                box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            ">
+                <h3>Deleted Student Information</h3>
+                <p><strong>ID:</strong> ${data.id}</p>
+                <p><strong>First Name:</strong> ${data.firstName}</p>
+                <p><strong>Last Name:</strong> ${data.lastName}</p>
+                <p><strong>Type:</strong> ${data.type}</p>
+                <p><strong>Date of Joining:</strong> ${data.dateOfJoining}</p>
+            </div>
+        `;
+    })
+    .catch(error => {
+        document.getElementById("result").innerHTML = `
+            <div style="
+                margin-top:20px;
+                padding:20px;
+                border-radius:12px;
+                background:#fff3cd;
+                color:#856404;
+            ">
+                ${error.message}
+            </div>
+        `;
+    });
+}
+</script>
+
+</body>
+</html>

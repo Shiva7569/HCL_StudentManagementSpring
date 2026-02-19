@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-wrapper">
+
+    <h1 class="dashboard-title">Student Management System</h1>
+
+    <div class="dashboard-grid">
+
+        <!-- Add Student -->
+        <div class="dashboard-card add" onclick="location.href='add-student.html'">
+            <i class="fa-solid fa-user-plus"></i>
+            <h2>Add Student</h2>
+            <p>Create and register new student records</p>
+        </div>
+
+        <!-- View Student -->
+        <div class="dashboard-card view" onclick="location.href='view-students.html'">
+            <i class="fa-solid fa-users"></i>
+            <h2>View Students</h2>
+            <p>See and sort student information</p>
+        </div>
+
+        <!-- Update Student -->
+        <div class="dashboard-card update" onclick="location.href='update-student.html'">
+            <i class="fa-solid fa-pen-to-square"></i>
+            <h2>Update Student</h2>
+            <p>Modify student details easily</p>
+        </div>
+
+        <!-- Delete Student -->
+        <div class="dashboard-card delete" onclick="location.href='delete-student.html'">
+            <i class="fa-solid fa-trash"></i>
+            <h2>Delete Student</h2>
+            <p>Remove student from database</p>
+        </div>
+
+    </div>
+
+    <button class="logout-btn" onclick="location.href='login.html'">Logout</button>
+
+</div>
+
+</body>
+</html>

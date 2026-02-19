@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Student Management System</h2>
+    <h3>Login</h3>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button class="primary-btn" onclick="login()">Login</button>
+</div>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    if(user === "admin" && pass === "admin123") {
+        window.location.href = "/dashboard.html";
+    } else {
+        alert("Invalid Credentials");
+    }
+}
+</script>
+
+</body>
+</html>
